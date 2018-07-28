@@ -14,8 +14,11 @@ Here the challenge is to:
  which turns out improved accuracy than simply saving those images.
 
  Method: Tensorflow object detection API
+ 
  Starting Model: ssd_mobilenet_v1_ppn_shared_box_predictor_300x300_coco14_sync_2018_07_03
+ 
  Image labelling tool: LabelImg
+ 
  Data format: tfrecord (converted from xml using xml_to_csv.py and generate_tfrecord.py)
 
  Steps: 
